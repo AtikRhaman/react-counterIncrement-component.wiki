@@ -8,7 +8,7 @@
 3. cd > appName > nom start
 4. React open in > localhost:3000
 
-## necessary tutorials
+## Necessary tutorials
 1. Javascript tutorial for react developers
 2. Object oriented programming in JavaScript
 3. 
