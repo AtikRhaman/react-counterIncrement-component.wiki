@@ -1,27 +1,25 @@
-# Setup my first react project
+# Setup my first react project in mac
 
 
-Setup environment
+## Setup environment
  go to the terminal> 
 1. sudo npm install -g create-react-app
 2. npm create-react-app appName (sudo, if need for permition)
 3. cd > appName > nom start
 4. React open in > localhost:3000
 
-
-React
-
-Watch: 
+## necessary tutorials
 1. Javascript tutorial for react developers
 2. Object oriented programming in JavaScript
 3. 
 4. 
 
-React Extensions: 
+## React Extensions: 
 Simple React Snippets
 1. cc = class components
 2. imrc = Import React/Component
 
+## Bootstrap installation in react project
 Install bootstrap > npm I bootstrap@latest
 import "bootstrap/dist/css/bootstrap.css"; (index.js)
 
